@@ -1,0 +1,11 @@
+{
+  "name": "discovery-interview-marketplace",
+  "owner": "Wachiraya-ai",
+  "plugins": [
+    {
+      "name": "discovery-interview",
+      "source": "./",
+      "description": "Requirements-gathering interview skill for new projects"
+    }
+  ]
+}
